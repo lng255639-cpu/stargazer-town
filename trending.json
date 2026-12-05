@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-04T01:36:31.017898+00:00",
+ "updatedAt": "2026-12-05T08:38:01.487452+00:00",
  "repos": [
   {
-   "full": "elementalsouls/Claude-BugHunter",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        elementalsouls /\n\n      Claude-BugHunter  \n\n    \n      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "lang": "Python",
-   "stars": 34495,
-   "forks": 3373,
-   "today": 1422
-  },
-  {
-   "full": "obra/superpowers",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        obra /\n\n      superpowers  \n\n    \n      An agentic skills framework & software development methodology that works.",
+   "full": "mattpocock/skills",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 332279,
-   "forks": 29731,
-   "today": 904
+   "stars": 339859,
+   "forks": 28772,
+   "today": 694
   },
   {
-   "full": "HKUDS/CLI-Anything",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        HKUDS /\n\n      CLI-Anything  \n\n    \n      \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "lang": "Python",
-   "stars": 70564,
-   "forks": 6615,
-   "today": 585
+   "full": "bitcoin/bitcoin",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        bitcoin /\n\n      bitcoin  \n\n    \n      Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": 91131,
+   "forks": 39568,
+   "today": 49
   },
   {
-   "full": "jingyaogong/minimind",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        jingyaogong /\n\n      minimind  \n\n    \n      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "full": "thesysdev/openui",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        thesysdev /\n\n      openui  \n\n    \n      The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 17513,
+   "forks": 1236,
+   "today": 231
+  },
+  {
+   "full": "andrewyng/openworker",
+   "desc": "",
    "lang": "Python",
-   "stars": 75305,
-   "forks": 9974,
-   "today": 513
+   "stars": 20563,
+   "forks": 2993,
+   "today": 297
+  },
+  {
+   "full": "Universidade-Livre/ciencia-da-computacao",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Universidade-Livre /\n\n      ciencia-da-computacao  \n\n    \n      🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+   "lang": "",
+   "stars": 21365,
+   "forks": 1768,
+   "today": 59
+  },
+  {
+   "full": "ravindu644/Droidspaces-OSS",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ravindu644 /\n\n      Droidspaces-OSS  \n\n    \n      A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "lang": "Kotlin",
+   "stars": 3213,
+   "forks": 399,
+   "today": 135
+  },
+  {
+   "full": "BitterSecurity/Decepticon",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 7348,
+   "forks": 1485,
+   "today": 28
+  },
+  {
+   "full": "Infisical/infisical",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Infisical /\n\n      infisical  \n\n    \n      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "lang": "TypeScript",
+   "stars": 31525,
+   "forks": 2616,
+   "today": 66
   },
   {
    "full": "cursor/plugins",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cursor /\n\n      plugins  \n\n    \n      Cursor plugin specification and official plugins",
    "lang": "TypeScript",
-   "stars": 21380,
-   "forks": 2532,
-   "today": 290
+   "stars": 21743,
+   "forks": 2671,
+   "today": 279
   },
   {
-   "full": "firecrawl/firecrawl",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        firecrawl /\n\n      firecrawl  \n\n    \n      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "full": "ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ChromeDevTools /\n\n      chrome-devtools-mcp  \n\n    \n      Chrome DevTools for coding agents",
    "lang": "TypeScript",
-   "stars": 216275,
-   "forks": 11538,
-   "today": 966
-  },
-  {
-   "full": "nginx/nginx",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nginx /\n\n      nginx  \n\n    \n      The official NGINX Open Source repository.",
-   "lang": "C",
-   "stars": 34359,
-   "forks": 8695,
-   "today": 119
-  },
-  {
-   "full": "openvinotoolkit/openvino",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openvinotoolkit /\n\n      openvino  \n\n    \n      OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-   "lang": "C++",
-   "stars": 13750,
-   "forks": 4051,
-   "today": 126
-  },
-  {
-   "full": "cathrynlavery/diagram-design",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cathrynlavery /\n\n      diagram-design  \n\n    \n      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "lang": "HTML",
-   "stars": 78598,
-   "forks": 5464,
-   "today": 759
-  },
-  {
-   "full": "mvanhorn/last30days-skill",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mvanhorn /\n\n      last30days-skill  \n\n    \n      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "lang": "Python",
-   "stars": 80245,
-   "forks": 7394,
-   "today": 689
+   "stars": 60721,
+   "forks": 4948,
+   "today": 158
   }
  ]
 }
