@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-06T08:22:58.482032+00:00",
+ "updatedAt": "2026-12-07T09:13:56.687833+00:00",
  "repos": [
   {
-   "full": "Infisical/infisical",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Infisical /\n\n      infisical  \n\n    \n      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "lang": "TypeScript",
-   "stars": 32171,
-   "forks": 2736,
-   "today": 499
-  },
-  {
-   "full": "jundot/omlx",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        jundot /\n\n      omlx  \n\n    \n      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-   "lang": "Python",
-   "stars": 24569,
-   "forks": 2364,
-   "today": 81
-  },
-  {
-   "full": "unslothai/unsloth",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        unslothai /\n\n      unsloth  \n\n    \n      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "lang": "Python",
-   "stars": 81354,
-   "forks": 7684,
-   "today": 181
-  },
-  {
-   "full": "mattpocock/skills",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": 340759,
-   "forks": 28912,
-   "today": 1125
+   "full": "Niko1221/Strata",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Niko1221 /\n\n      Strata  \n\n    \n      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": 55102,
+   "forks": 6362,
+   "today": 1170
   },
   {
    "full": "bitcoin/bitcoin",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        bitcoin /\n\n      bitcoin  \n\n    \n      Bitcoin Core integration/staging tree",
    "lang": "C++",
-   "stars": 91378,
-   "forks": 39668,
-   "today": 307
+   "stars": 91907,
+   "forks": 39783,
+   "today": 276
   },
   {
-   "full": "Niko1221/Strata",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Niko1221 /\n\n      Strata  \n\n    \n      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "full": "andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 21696,
+   "forks": 3201,
+   "today": 427
+  },
+  {
+   "full": "jundot/omlx",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        jundot /\n\n      omlx  \n\n    \n      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "lang": "Python",
+   "stars": 24865,
+   "forks": 2471,
+   "today": 306
+  },
+  {
+   "full": "jesdga95/basalt",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        jesdga95 /\n\n      basalt  \n\n    \n      Local inference engine optimized for NVIDIA Blackwell",
    "lang": "C++",
-   "stars": 52374,
-   "forks": 6063,
-   "today": 804
+   "stars": 3678,
+   "forks": 695,
+   "today": 304
   },
   {
-   "full": "ggml-org/llama.cpp",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ggml-org /\n\n      llama.cpp  \n\n    \n      LLM inference in C/C++",
-   "lang": "C++",
-   "stars": 137760,
-   "forks": 26695,
-   "today": 173
-  },
-  {
-   "full": "cursor/plugins",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cursor /\n\n      plugins  \n\n    \n      Cursor plugin specification and official plugins",
+   "full": "Infisical/infisical",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Infisical /\n\n      infisical  \n\n    \n      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "lang": "TypeScript",
-   "stars": 21985,
-   "forks": 2767,
-   "today": 274
+   "stars": 32782,
+   "forks": 2845,
+   "today": 702
+  },
+  {
+   "full": "ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ChromeDevTools /\n\n      chrome-devtools-mcp  \n\n    \n      Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": 61535,
+   "forks": 5152,
+   "today": 405
+  },
+  {
+   "full": "RinDig/icm-architect",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        RinDig /\n\n      icm-architect  \n\n    \n      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": 7756,
+   "forks": 704,
+   "today": 2723
+  },
+  {
+   "full": "unslothai/unsloth",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        unslothai /\n\n      unsloth  \n\n    \n      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 81844,
+   "forks": 7789,
+   "today": 476
   },
   {
    "full": "thesysdev/openui",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        thesysdev /\n\n      openui  \n\n    \n      The Open Standard for Generative UI",
    "lang": "TypeScript",
-   "stars": 18547,
-   "forks": 1353,
-   "today": 964
-  },
-  {
-   "full": "Alishahryar1/free-claude-code",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Alishahryar1 /\n\n      free-claude-code  \n\n    \n      Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "lang": "Python",
-   "stars": 77540,
-   "forks": 12115,
-   "today": 397
+   "stars": 19841,
+   "forks": 1505,
+   "today": 1056
   }
  ]
 }
