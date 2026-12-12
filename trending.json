@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-11T15:57:04.898521+00:00",
+ "updatedAt": "2026-12-12T15:12:47.530823+00:00",
  "repos": [
   {
    "full": "mksglu/context-mode",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mksglu /\n\n      context-mode  \n\n    \n      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "lang": "JavaScript",
-   "stars": 36350,
-   "forks": 2470,
-   "today": 469
+   "stars": 37528,
+   "forks": 2518,
+   "today": 1273
+  },
+  {
+   "full": "zed-industries/gpui",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        zed-industries /\n\n      gpui  \n\n    \n      A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "lang": "Rust",
+   "stars": 5771,
+   "forks": 349,
+   "today": 648
+  },
+  {
+   "full": "langbot-app/LangBot",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        langbot-app /\n\n      LangBot  \n\n    \n      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 23652,
+   "forks": 2320,
+   "today": 926
+  },
+  {
+   "full": "BaaRai/ARTEX",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BaaRai /\n\n      ARTEX  \n\n    \n      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "lang": "Go",
+   "stars": 38712,
+   "forks": 14008,
+   "today": 1501
+  },
+  {
+   "full": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "desc": "",
+   "lang": "Lua",
+   "stars": 2155,
+   "forks": 682,
+   "today": 108
   },
   {
    "full": "cloudflare/security-audit-skill",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cloudflare /\n\n      security-audit-skill  \n\n    \n      A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "lang": "JavaScript",
-   "stars": 84721,
-   "forks": 5830,
-   "today": 453
-  },
-  {
-   "full": "langbot-app/LangBot",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        langbot-app /\n\n      LangBot  \n\n    \n      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-   "lang": "Python",
-   "stars": 22783,
-   "forks": 2180,
-   "today": 1555
+   "stars": 85949,
+   "forks": 5998,
+   "today": 1418
   },
   {
    "full": "koala73/worldmonitor",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        koala73 /\n\n      worldmonitor  \n\n    \n      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "lang": "TypeScript",
-   "stars": 92757,
-   "forks": 14551,
-   "today": 673
+   "stars": 93294,
+   "forks": 14660,
+   "today": 608
   },
   {
-   "full": "KKKKhazix/khazix-skills",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KKKKhazix /\n\n      khazix-skills  \n\n    \n      数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-   "lang": "Python",
-   "stars": 23380,
-   "forks": 2459,
-   "today": 175
-  },
-  {
-   "full": "hindsightai/hindsight",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        hindsightai /\n\n      hindsight  \n\n    \n      Hindsight: Agent Memory That Learns",
-   "lang": "Python",
-   "stars": 70503,
-   "forks": 8638,
-   "today": 1288
-  },
-  {
-   "full": "forcedotcom/sf-skills",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        forcedotcom /\n\n      sf-skills  \n\n    \n      Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-   "lang": "Python",
-   "stars": 1456,
-   "forks": 513,
-   "today": 213
-  },
-  {
-   "full": "MiniMax-AI/minimax-code",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        MiniMax-AI /\n\n      minimax-code  \n\n    \n      MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "full": "CopilotKit/OpenBot",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        CopilotKit /\n\n      OpenBot  \n\n    \n      The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
    "lang": "TypeScript",
-   "stars": 3253,
-   "forks": 466,
-   "today": 413
+   "stars": 15370,
+   "forks": 1994,
+   "today": 223
   },
   {
-   "full": "MervinPraison/PraisonAI",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        MervinPraison /\n\n      PraisonAI  \n\n    \n      Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "full": "NousResearch/hermes-agent",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NousResearch /\n\n      hermes-agent  \n\n    \n      The agent that grows with you",
    "lang": "Python",
-   "stars": 9980,
-   "forks": 1725,
-   "today": 24
+   "stars": 270918,
+   "forks": 61939,
+   "today": 336
   },
   {
    "full": "DietrichGebert/ponytail",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        DietrichGebert /\n\n      ponytail  \n\n    \n      Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "lang": "JavaScript",
-   "stars": 209045,
-   "forks": 12174,
-   "today": 645
+   "stars": 210126,
+   "forks": 12352,
+   "today": 1110
   }
  ]
 }
