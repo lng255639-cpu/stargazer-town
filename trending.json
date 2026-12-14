@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-13T13:59:18.192616+00:00",
+ "updatedAt": "2026-12-14T15:02:00.234679+00:00",
  "repos": [
+  {
+   "full": "heygen-com/hyperframes",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        heygen-com /\n\n      hyperframes  \n\n    \n      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "lang": "TypeScript",
+   "stars": 103104,
+   "forks": 9784,
+   "today": 2731
+  },
   {
    "full": "mksglu/context-mode",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mksglu /\n\n      context-mode  \n\n    \n      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "lang": "JavaScript",
-   "stars": 38504,
-   "forks": 2751,
-   "today": 1067
+   "stars": 40004,
+   "forks": 2832,
+   "today": 1524
   },
   {
-   "full": "DietrichGebert/ponytail",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        DietrichGebert /\n\n      ponytail  \n\n    \n      Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "lang": "JavaScript",
-   "stars": 211361,
-   "forks": 12643,
-   "today": 1323
+   "full": "abhinavxd/libredesk",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        abhinavxd /\n\n      libredesk  \n\n    \n      Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "lang": "Go",
+   "stars": 4711,
+   "forks": 624,
+   "today": 773
   },
   {
-   "full": "cloudflare/security-audit-skill",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cloudflare /\n\n      security-audit-skill  \n\n    \n      A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "lang": "JavaScript",
-   "stars": 86701,
-   "forks": 6274,
-   "today": 835
+   "full": "horizon-rust/horizon",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        horizon-rust /\n\n      horizon  \n\n    \n      Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 12432,
+   "forks": 2439,
+   "today": 131
+  },
+  {
+   "full": "openai/skills",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      skills  \n\n    \n      Skills Catalog for Codex",
+   "lang": "Python",
+   "stars": 29701,
+   "forks": 2155,
+   "today": 99
+  },
+  {
+   "full": "Alishahryar1/free-claude-code",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Alishahryar1 /\n\n      free-claude-code  \n\n    \n      Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "lang": "Python",
+   "stars": 79727,
+   "forks": 12383,
+   "today": 500
   },
   {
    "full": "twobirdsfly/Hentai-Park",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        twobirdsfly /\n\n      Hentai-Park  \n\n    \n      跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "lang": "TypeScript",
-   "stars": 10907,
-   "forks": 1363,
-   "today": 1651
-  },
-  {
-   "full": "koala73/worldmonitor",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        koala73 /\n\n      worldmonitor  \n\n    \n      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "lang": "TypeScript",
-   "stars": 93861,
-   "forks": 14848,
-   "today": 606
-  },
-  {
-   "full": "KeygraphHQ/shannon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KeygraphHQ /\n\n      shannon  \n\n    \n      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "lang": "TypeScript",
-   "stars": 53151,
-   "forks": 6318,
-   "today": 78
+   "stars": 14444,
+   "forks": 1852,
+   "today": 3388
   },
   {
    "full": "AlexsJones/llmfit",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        AlexsJones /\n\n      llmfit  \n\n    \n      Hundreds of models & providers. One command to find what runs on your hardware.",
    "lang": "Rust",
-   "stars": 40022,
-   "forks": 2665,
-   "today": 193
+   "stars": 40595,
+   "forks": 2857,
+   "today": 553
+  },
+  {
+   "full": "KeygraphHQ/shannon",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KeygraphHQ /\n\n      shannon  \n\n    \n      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 53853,
+   "forks": 6557,
+   "today": 672
   },
   {
    "full": "NousResearch/hermes-agent",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NousResearch /\n\n      hermes-agent  \n\n    \n      The agent that grows with you",
    "lang": "Python",
-   "stars": 271419,
-   "forks": 62279,
-   "today": 579
-  },
-  {
-   "full": "shiyu-coder/Kronos",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shiyu-coder /\n\n      Kronos  \n\n    \n      Kronos: A Foundation Model for the Language of Financial Markets",
-   "lang": "Python",
-   "stars": 48913,
-   "forks": 8112,
-   "today": 65
-  },
-  {
-   "full": "MervinPraison/PraisonAI",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        MervinPraison /\n\n      PraisonAI  \n\n    \n      Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-   "lang": "Python",
-   "stars": 10175,
-   "forks": 1806,
-   "today": 27
+   "stars": 272062,
+   "forks": 62556,
+   "today": 676
   }
  ]
 }
