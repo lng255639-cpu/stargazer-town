@@ -1,85 +1,85 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-16T11:59:11.259135+00:00",
+ "updatedAt": "2026-12-17T06:46:55.810176+00:00",
  "repos": [
   {
    "full": "openai/plugins",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      plugins  \n\n    \n      OpenAI Plugins",
    "lang": "JavaScript",
-   "stars": 9492,
-   "forks": 1220,
-   "today": 621
+   "stars": 10439,
+   "forks": 1282,
+   "today": 620
   },
   {
    "full": "danieldaeschle/rusty-teams",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        danieldaeschle /\n\n      rusty-teams  \n\n    \n      A fast, native Microsoft Teams chat client.",
    "lang": "Rust",
-   "stars": 2234,
-   "forks": 261,
-   "today": 830
+   "stars": 2742,
+   "forks": 297,
+   "today": 825
   },
   {
    "full": "heygen-com/hyperframes",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        heygen-com /\n\n      hyperframes  \n\n    \n      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "lang": "TypeScript",
-   "stars": 107798,
-   "forks": 10152,
-   "today": 2126
+   "stars": 109025,
+   "forks": 10161,
+   "today": 2118
   },
   {
    "full": "shanraisshan/claude-code-best-practice",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars": 70677,
-   "forks": 6989,
-   "today": 160
+   "stars": 71639,
+   "forks": 7048,
+   "today": 753
   },
   {
    "full": "mattpocock/skills",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 348977,
-   "forks": 29642,
+   "stars": 349967,
+   "forks": 29681,
    "today": 1313
   },
   {
    "full": "BitterSecurity/Decepticon",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": 17165,
-   "forks": 3045,
-   "today": 2615
+   "stars": 18282,
+   "forks": 3141,
+   "today": 2614
   },
   {
    "full": "Zaneris/passenger",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Zaneris /\n\n      passenger  \n\n    \n      An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
    "lang": "C#",
-   "stars": 1663,
-   "forks": 120,
-   "today": 521
+   "stars": 1973,
+   "forks": 143,
+   "today": 523
   },
   {
    "full": "horizon-rust/horizon",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        horizon-rust /\n\n      horizon  \n\n    \n      Minecraft 26.3 rewritten in Rust.",
    "lang": "Rust",
-   "stars": 14470,
-   "forks": 2583,
+   "stars": 14958,
+   "forks": 2520,
    "today": 1040
   },
   {
    "full": "jamwithai/production-agentic-rag-course",
    "desc": "",
    "lang": "Python",
-   "stars": 10687,
-   "forks": 2333,
-   "today": 170
+   "stars": 11034,
+   "forks": 2364,
+   "today": 173
   },
   {
    "full": "vllm-project/vllm-ascend",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        vllm-project /\n\n      vllm-ascend  \n\n    \n      Community maintained hardware plugin for vLLM on Huawei Ascend",
    "lang": "Python",
-   "stars": 3294,
-   "forks": 3046,
+   "stars": 3411,
+   "forks": 3057,
    "today": 6
   }
  ]
