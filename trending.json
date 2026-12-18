@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-17T06:46:55.810176+00:00",
+ "updatedAt": "2026-12-18T06:01:42.567730+00:00",
  "repos": [
   {
    "full": "openai/plugins",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      plugins  \n\n    \n      OpenAI Plugins",
    "lang": "JavaScript",
-   "stars": 10439,
-   "forks": 1282,
-   "today": 620
-  },
-  {
-   "full": "danieldaeschle/rusty-teams",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        danieldaeschle /\n\n      rusty-teams  \n\n    \n      A fast, native Microsoft Teams chat client.",
-   "lang": "Rust",
-   "stars": 2742,
-   "forks": 297,
-   "today": 825
-  },
-  {
-   "full": "heygen-com/hyperframes",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        heygen-com /\n\n      hyperframes  \n\n    \n      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "lang": "TypeScript",
-   "stars": 109025,
-   "forks": 10161,
-   "today": 2118
-  },
-  {
-   "full": "shanraisshan/claude-code-best-practice",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
-   "lang": "HTML",
-   "stars": 71639,
-   "forks": 7048,
-   "today": 753
+   "stars": 11517,
+   "forks": 1354,
+   "today": 1248
   },
   {
    "full": "mattpocock/skills",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 349967,
-   "forks": 29681,
-   "today": 1313
+   "stars": 351136,
+   "forks": 29772,
+   "today": 1347
+  },
+  {
+   "full": "shanraisshan/claude-code-best-practice",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 72784,
+   "forks": 7112,
+   "today": 1265
+  },
+  {
+   "full": "google-gemini/gemini-skills",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      gemini-skills  \n\n    \n      Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": 6154,
+   "forks": 652,
+   "today": 265
+  },
+  {
+   "full": "danieldaeschle/rusty-teams",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        danieldaeschle /\n\n      rusty-teams  \n\n    \n      A fast, native Microsoft Teams chat client.",
+   "lang": "Rust",
+   "stars": 3122,
+   "forks": 332,
+   "today": 670
+  },
+  {
+   "full": "gofiber/fiber",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        gofiber /\n\n      fiber  \n\n    \n      ⚡️ Express inspired web framework written in Go",
+   "lang": "Go",
+   "stars": 41028,
+   "forks": 2252,
+   "today": 385
+  },
+  {
+   "full": "commaai/openpilot",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        commaai /\n\n      openpilot  \n\n    \n      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": 65493,
+   "forks": 11588,
+   "today": 218
+  },
+  {
+   "full": "aquasecurity/trivy",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        aquasecurity /\n\n      trivy  \n\n    \n      Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "lang": "Go",
+   "stars": 40888,
+   "forks": 1083,
+   "today": 369
+  },
+  {
+   "full": "Zaneris/passenger",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Zaneris /\n\n      passenger  \n\n    \n      A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+   "lang": "C#",
+   "stars": 2209,
+   "forks": 155,
+   "today": 386
   },
   {
    "full": "BitterSecurity/Decepticon",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": 18282,
-   "forks": 3141,
-   "today": 2614
-  },
-  {
-   "full": "Zaneris/passenger",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Zaneris /\n\n      passenger  \n\n    \n      An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-   "lang": "C#",
-   "stars": 1973,
-   "forks": 143,
-   "today": 523
-  },
-  {
-   "full": "horizon-rust/horizon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        horizon-rust /\n\n      horizon  \n\n    \n      Minecraft 26.3 rewritten in Rust.",
-   "lang": "Rust",
-   "stars": 14958,
-   "forks": 2520,
-   "today": 1040
-  },
-  {
-   "full": "jamwithai/production-agentic-rag-course",
-   "desc": "",
-   "lang": "Python",
-   "stars": 11034,
-   "forks": 2364,
-   "today": 173
-  },
-  {
-   "full": "vllm-project/vllm-ascend",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        vllm-project /\n\n      vllm-ascend  \n\n    \n      Community maintained hardware plugin for vLLM on Huawei Ascend",
-   "lang": "Python",
-   "stars": 3411,
-   "forks": 3057,
-   "today": 6
+   "stars": 19396,
+   "forks": 3266,
+   "today": 1419
   }
  ]
 }
