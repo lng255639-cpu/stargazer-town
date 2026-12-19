@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-18T06:01:42.567730+00:00",
+ "updatedAt": "2026-12-19T05:50:09.925410+00:00",
  "repos": [
-  {
-   "full": "openai/plugins",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      plugins  \n\n    \n      OpenAI Plugins",
-   "lang": "JavaScript",
-   "stars": 11517,
-   "forks": 1354,
-   "today": 1248
-  },
   {
    "full": "mattpocock/skills",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 351136,
-   "forks": 29772,
-   "today": 1347
+   "stars": 352253,
+   "forks": 29869,
+   "today": 1243
   },
   {
-   "full": "shanraisshan/claude-code-best-practice",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
-   "lang": "HTML",
-   "stars": 72784,
-   "forks": 7112,
-   "today": 1265
+   "full": "Leonxlnx/cinetic",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Leonxlnx /\n\n      cinetic  \n\n    \n      Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 4255,
+   "forks": 287,
+   "today": 677
+  },
+  {
+   "full": "openai/plugins",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      plugins  \n\n    \n      OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 12083,
+   "forks": 1417,
+   "today": 1136
+  },
+  {
+   "full": "php/php-src",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        php /\n\n      php-src  \n\n    \n      The PHP Interpreter",
+   "lang": "C",
+   "stars": 42005,
+   "forks": 8566,
+   "today": 24
   },
   {
    "full": "google-gemini/gemini-skills",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      gemini-skills  \n\n    \n      Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars": 6154,
-   "forks": 652,
-   "today": 265
-  },
-  {
-   "full": "danieldaeschle/rusty-teams",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        danieldaeschle /\n\n      rusty-teams  \n\n    \n      A fast, native Microsoft Teams chat client.",
-   "lang": "Rust",
-   "stars": 3122,
-   "forks": 332,
-   "today": 670
-  },
-  {
-   "full": "gofiber/fiber",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        gofiber /\n\n      fiber  \n\n    \n      ⚡️ Express inspired web framework written in Go",
-   "lang": "Go",
-   "stars": 41028,
-   "forks": 2252,
-   "today": 385
+   "stars": 6667,
+   "forks": 683,
+   "today": 718
   },
   {
    "full": "commaai/openpilot",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        commaai /\n\n      openpilot  \n\n    \n      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "lang": "Python",
-   "stars": 65493,
-   "forks": 11588,
-   "today": 218
+   "stars": 65899,
+   "forks": 11623,
+   "today": 719
   },
   {
-   "full": "aquasecurity/trivy",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        aquasecurity /\n\n      trivy  \n\n    \n      Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-   "lang": "Go",
-   "stars": 40888,
-   "forks": 1083,
-   "today": 369
+   "full": "shanraisshan/claude-code-best-practice",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 73733,
+   "forks": 7154,
+   "today": 1184
   },
   {
-   "full": "Zaneris/passenger",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Zaneris /\n\n      passenger  \n\n    \n      A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-   "lang": "C#",
-   "stars": 2209,
-   "forks": 155,
-   "today": 386
+   "full": "obra/superpowers",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        obra /\n\n      superpowers  \n\n    \n      An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 340529,
+   "forks": 30310,
+   "today": 712
   },
   {
-   "full": "BitterSecurity/Decepticon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
-   "lang": "Python",
-   "stars": 19396,
-   "forks": 3266,
-   "today": 1419
+   "full": "unitycatalog/unitycatalog",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        unitycatalog /\n\n      unitycatalog  \n\n    \n      Open, Multi-modal Catalog for Data & AI",
+   "lang": "Java",
+   "stars": 4097,
+   "forks": 761,
+   "today": 68
+  },
+  {
+   "full": "fastrepl/anarlog",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        fastrepl /\n\n      anarlog  \n\n    \n      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 10673,
+   "forks": 889,
+   "today": 24
   }
  ]
 }
