@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-19T05:50:09.925410+00:00",
+ "updatedAt": "2026-12-20T05:47:48.422688+00:00",
  "repos": [
   {
-   "full": "mattpocock/skills",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": 352253,
-   "forks": 29869,
-   "today": 1243
+   "full": "google/GNM",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      GNM  \n\n    \n      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 3183,
+   "forks": 297,
+   "today": 351
   },
   {
    "full": "Leonxlnx/cinetic",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Leonxlnx /\n\n      cinetic  \n\n    \n      Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars": 4255,
-   "forks": 287,
-   "today": 677
+   "stars": 5591,
+   "forks": 363,
+   "today": 1319
   },
   {
-   "full": "openai/plugins",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      plugins  \n\n    \n      OpenAI Plugins",
-   "lang": "JavaScript",
-   "stars": 12083,
-   "forks": 1417,
-   "today": 1136
-  },
-  {
-   "full": "php/php-src",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        php /\n\n      php-src  \n\n    \n      The PHP Interpreter",
-   "lang": "C",
-   "stars": 42005,
-   "forks": 8566,
-   "today": 24
-  },
-  {
-   "full": "google-gemini/gemini-skills",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      gemini-skills  \n\n    \n      Skills for the Gemini API, SDK and model/agent interactions",
+   "full": "sickn33/agentic-awesome-skills",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        sickn33 /\n\n      agentic-awesome-skills  \n\n    \n      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars": 6667,
-   "forks": 683,
-   "today": 718
+   "stars": 52269,
+   "forks": 7601,
+   "today": 91
+  },
+  {
+   "full": "HiveForensics-AI/knolo-core",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        HiveForensics-AI /\n\n      knolo-core  \n\n    \n      The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars": 522,
+   "forks": 280,
+   "today": 21
+  },
+  {
+   "full": "mattpocock/skills",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 353212,
+   "forks": 29939,
+   "today": 1170
   },
   {
    "full": "commaai/openpilot",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        commaai /\n\n      openpilot  \n\n    \n      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "lang": "Python",
-   "stars": 65899,
-   "forks": 11623,
-   "today": 719
-  },
-  {
-   "full": "shanraisshan/claude-code-best-practice",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shanraisshan /\n\n      claude-code-best-practice  \n\n    \n      from vibe coding to agentic engineering - practice makes claude perfect",
-   "lang": "HTML",
-   "stars": 73733,
-   "forks": 7154,
-   "today": 1184
-  },
-  {
-   "full": "obra/superpowers",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        obra /\n\n      superpowers  \n\n    \n      An agentic skills framework & software development methodology that works.",
-   "lang": "Shell",
-   "stars": 340529,
-   "forks": 30310,
-   "today": 712
-  },
-  {
-   "full": "unitycatalog/unitycatalog",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        unitycatalog /\n\n      unitycatalog  \n\n    \n      Open, Multi-modal Catalog for Data & AI",
-   "lang": "Java",
-   "stars": 4097,
-   "forks": 761,
-   "today": 68
+   "stars": 66263,
+   "forks": 11643,
+   "today": 382
   },
   {
    "full": "fastrepl/anarlog",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        fastrepl /\n\n      anarlog  \n\n    \n      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars": 10673,
-   "forks": 889,
-   "today": 24
+   "stars": 11193,
+   "forks": 910,
+   "today": 595
+  },
+  {
+   "full": "NVIDIA/physicsnemo",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      physicsnemo  \n\n    \n      PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "lang": "Python",
+   "stars": 4177,
+   "forks": 910,
+   "today": 304
+  },
+  {
+   "full": "antirez/ds4",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        antirez /\n\n      ds4  \n\n    \n      DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "lang": "C",
+   "stars": 24904,
+   "forks": 2448,
+   "today": 77
+  },
+  {
+   "full": "0x4m4/hexstrike-ai",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        0x4m4 /\n\n      hexstrike-ai  \n\n    \n      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "lang": "Python",
+   "stars": 15846,
+   "forks": 3281,
+   "today": 299
   }
  ]
 }
