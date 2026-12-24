@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-23T06:45:39.354138+00:00",
+ "updatedAt": "2026-12-24T06:54:50.782943+00:00",
  "repos": [
   {
-   "full": "NVIDIA/NOCA",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      NOCA  \n\n    \n      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "full": "mlflow/mlflow",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mlflow /\n\n      mlflow  \n\n    \n      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "lang": "Python",
-   "stars": 9505,
-   "forks": 812,
-   "today": 2518
+   "stars": 29780,
+   "forks": 6813,
+   "today": 14
   },
   {
-   "full": "google/GNM",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      GNM  \n\n    \n      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "full": "pydantic/pydantic",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        pydantic /\n\n      pydantic  \n\n    \n      Data validation using Python type hints",
    "lang": "Python",
-   "stars": 8483,
-   "forks": 767,
-   "today": 2312
+   "stars": 30299,
+   "forks": 3411,
+   "today": 34
   },
   {
-   "full": "deepseek-ai/3FS",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        deepseek-ai /\n\n      3FS  \n\n    \n       A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-   "lang": "C++",
-   "stars": 12285,
-   "forks": 1297,
-   "today": 568
+   "full": "apache/kafka",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        apache /\n\n      kafka  \n\n    \n      Apache Kafka - A distributed event streaming platform",
+   "lang": "Java",
+   "stars": 34501,
+   "forks": 15793,
+   "today": 17
   },
   {
-   "full": "google/skills",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      skills  \n\n    \n      Agent Skills for Google products and technologies",
-   "lang": "Python",
-   "stars": 26850,
-   "forks": 2235,
-   "today": 117
-  },
-  {
-   "full": "sickn33/agentic-awesome-skills",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        sickn33 /\n\n      agentic-awesome-skills  \n\n    \n      3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "lang": "Python",
-   "stars": 54347,
-   "forks": 7787,
-   "today": 828
-  },
-  {
-   "full": "HKUDS/Vibe-Trading",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        HKUDS /\n\n      Vibe-Trading  \n\n    \n      \"Vibe-Trading: Your Personal Trading Agent\"",
-   "lang": "Python",
-   "stars": 42655,
-   "forks": 6763,
-   "today": 838
-  },
-  {
-   "full": "NVIDIA/garak",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      garak  \n\n    \n      the LLM vulnerability scanner",
-   "lang": "Python",
-   "stars": 12647,
-   "forks": 1883,
-   "today": 1025
-  },
-  {
-   "full": "google-research/harness2",
-   "desc": "",
-   "lang": "Python",
-   "stars": 32635,
-   "forks": 3219,
-   "today": 510
-  },
-  {
-   "full": "alibaba/open-code-review",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-   "lang": "Go",
-   "stars": 60121,
-   "forks": 4658,
-   "today": 63
-  },
-  {
-   "full": "openhackai/OpenHack",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openhackai /\n\n      OpenHack  \n\n    \n      The #1 Open Source Pentest Harness",
+   "full": "solidjs/solid",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        solidjs /\n\n      solid  \n\n    \n      A declarative, efficient, and flexible JavaScript library for building user interfaces.",
    "lang": "TypeScript",
-   "stars": 5211,
-   "forks": 802,
-   "today": 1089
+   "stars": 37244,
+   "forks": 1265,
+   "today": 1
+  },
+  {
+   "full": "sveltejs/svelte",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        sveltejs /\n\n      svelte  \n\n    \n      web development for the rest of us",
+   "lang": "JavaScript",
+   "stars": 90282,
+   "forks": 5442,
+   "today": 24
+  },
+  {
+   "full": "golang/go",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        golang /\n\n      go  \n\n    \n      The Go programming language",
+   "lang": "Go",
+   "stars": 138446,
+   "forks": 19595,
+   "today": 45
+  },
+  {
+   "full": "dmlc/xgboost",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        dmlc /\n\n      xgboost  \n\n    \n      Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "lang": "C++",
+   "stars": 29207,
+   "forks": 9049,
+   "today": 5
+  },
+  {
+   "full": "vllm-project/vllm",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        vllm-project /\n\n      vllm  \n\n    \n      A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "lang": "Python",
+   "stars": 99468,
+   "forks": 26733,
+   "today": 55
+  },
+  {
+   "full": "n8n-io/n8n",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        n8n-io /\n\n      n8n  \n\n    \n      Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "lang": "TypeScript",
+   "stars": 215250,
+   "forks": 61974,
+   "today": 139
+  },
+  {
+   "full": "electron/electron",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        electron /\n\n      electron  \n\n    \n       Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+   "lang": "C++",
+   "stars": 124574,
+   "forks": 18010,
+   "today": 17
   }
  ]
 }
