@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-24T06:54:50.782943+00:00",
+ "updatedAt": "2026-12-25T07:13:32.816394+00:00",
  "repos": [
   {
-   "full": "mlflow/mlflow",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mlflow /\n\n      mlflow  \n\n    \n      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "full": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nextlevelbuilder /\n\n      ui-ux-pro-max-skill  \n\n    \n      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "lang": "Python",
-   "stars": 29780,
-   "forks": 6813,
-   "today": 14
+   "stars": 170614,
+   "forks": 17768,
+   "today": 1251
   },
   {
-   "full": "pydantic/pydantic",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        pydantic /\n\n      pydantic  \n\n    \n      Data validation using Python type hints",
-   "lang": "Python",
-   "stars": 30299,
-   "forks": 3411,
-   "today": 34
-  },
-  {
-   "full": "apache/kafka",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        apache /\n\n      kafka  \n\n    \n      Apache Kafka - A distributed event streaming platform",
-   "lang": "Java",
-   "stars": 34501,
-   "forks": 15793,
-   "today": 17
-  },
-  {
-   "full": "solidjs/solid",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        solidjs /\n\n      solid  \n\n    \n      A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-   "lang": "TypeScript",
-   "stars": 37244,
-   "forks": 1265,
-   "today": 1
-  },
-  {
-   "full": "sveltejs/svelte",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        sveltejs /\n\n      svelte  \n\n    \n      web development for the rest of us",
+   "full": "google-gemini/demolab",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      demolab  \n\n    \n      Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "lang": "JavaScript",
-   "stars": 90282,
-   "forks": 5442,
-   "today": 24
+   "stars": 9631,
+   "forks": 606,
+   "today": 560
   },
   {
-   "full": "golang/go",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        golang /\n\n      go  \n\n    \n      The Go programming language",
-   "lang": "Go",
-   "stars": 138446,
-   "forks": 19595,
-   "today": 45
-  },
-  {
-   "full": "dmlc/xgboost",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        dmlc /\n\n      xgboost  \n\n    \n      Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-   "lang": "C++",
-   "stars": 29207,
-   "forks": 9049,
-   "today": 5
-  },
-  {
-   "full": "vllm-project/vllm",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        vllm-project /\n\n      vllm  \n\n    \n      A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "full": "google/skills",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      skills  \n\n    \n      Agent Skills for Google products and technologies",
    "lang": "Python",
-   "stars": 99468,
-   "forks": 26733,
-   "today": 55
+   "stars": 27560,
+   "forks": 2276,
+   "today": 267
   },
   {
-   "full": "n8n-io/n8n",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        n8n-io /\n\n      n8n  \n\n    \n      Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "full": "NVIDIA/NOCA",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      NOCA  \n\n    \n      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": 12575,
+   "forks": 1073,
+   "today": 1669
+  },
+  {
+   "full": "earendil-works/pi",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        earendil-works /\n\n      pi  \n\n    \n      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "lang": "TypeScript",
-   "stars": 215250,
-   "forks": 61974,
-   "today": 139
+   "stars": 129539,
+   "forks": 16830,
+   "today": 422
   },
   {
-   "full": "electron/electron",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        electron /\n\n      electron  \n\n    \n       Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-   "lang": "C++",
-   "stars": 124574,
-   "forks": 18010,
-   "today": 17
+   "full": "stablyai/orca",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        stablyai /\n\n      orca  \n\n    \n      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 211838,
+   "forks": 13759,
+   "today": 3035
+  },
+  {
+   "full": "kalil0321/reverse-api-engineer",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        kalil0321 /\n\n      reverse-api-engineer  \n\n    \n      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 10480,
+   "forks": 976,
+   "today": 986
+  },
+  {
+   "full": "f/prompts.chat",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        f /\n\n      prompts.chat  \n\n    \n      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "lang": "MDX",
+   "stars": 181357,
+   "forks": 22939,
+   "today": 127
+  },
+  {
+   "full": "hacksider/Deep-Live-Cam",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        hacksider /\n\n      Deep-Live-Cam  \n\n    \n      real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": 102149,
+   "forks": 14863,
+   "today": 450
+  },
+  {
+   "full": "alibaba/open-code-review",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars": 60971,
+   "forks": 4713,
+   "today": 444
   }
  ]
 }
