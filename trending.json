@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-25T07:13:32.816394+00:00",
+ "updatedAt": "2026-12-26T06:53:03.391715+00:00",
  "repos": [
   {
-   "full": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nextlevelbuilder /\n\n      ui-ux-pro-max-skill  \n\n    \n      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "lang": "Python",
-   "stars": 170614,
-   "forks": 17768,
-   "today": 1251
+   "full": "ccch1mneyyy/dsh-Go",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ccch1mneyyy /\n\n      dsh-Go  \n\n    \n      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "lang": "Dart",
+   "stars": 78367,
+   "forks": 3263,
+   "today": 2375
   },
   {
    "full": "google-gemini/demolab",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      demolab  \n\n    \n      Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "lang": "JavaScript",
-   "stars": 9631,
-   "forks": 606,
-   "today": 560
-  },
-  {
-   "full": "google/skills",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      skills  \n\n    \n      Agent Skills for Google products and technologies",
-   "lang": "Python",
-   "stars": 27560,
-   "forks": 2276,
-   "today": 267
-  },
-  {
-   "full": "NVIDIA/NOCA",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      NOCA  \n\n    \n      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-   "lang": "Python",
-   "stars": 12575,
-   "forks": 1073,
-   "today": 1669
-  },
-  {
-   "full": "earendil-works/pi",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        earendil-works /\n\n      pi  \n\n    \n      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-   "lang": "TypeScript",
-   "stars": 129539,
-   "forks": 16830,
-   "today": 422
-  },
-  {
-   "full": "stablyai/orca",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        stablyai /\n\n      orca  \n\n    \n      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "lang": "TypeScript",
-   "stars": 211838,
-   "forks": 13759,
-   "today": 3035
-  },
-  {
-   "full": "kalil0321/reverse-api-engineer",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        kalil0321 /\n\n      reverse-api-engineer  \n\n    \n      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "lang": "Python",
-   "stars": 10480,
-   "forks": 976,
-   "today": 986
-  },
-  {
-   "full": "f/prompts.chat",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        f /\n\n      prompts.chat  \n\n    \n      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-   "lang": "MDX",
-   "stars": 181357,
-   "forks": 22939,
-   "today": 127
-  },
-  {
-   "full": "hacksider/Deep-Live-Cam",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        hacksider /\n\n      Deep-Live-Cam  \n\n    \n      real time face swap and one-click video deepfake with only a single image",
-   "lang": "Python",
-   "stars": 102149,
-   "forks": 14863,
-   "today": 450
+   "stars": 10342,
+   "forks": 642,
+   "today": 870
   },
   {
    "full": "alibaba/open-code-review",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "lang": "Go",
-   "stars": 60971,
-   "forks": 4713,
-   "today": 444
+   "stars": 61369,
+   "forks": 4750,
+   "today": 469
+  },
+  {
+   "full": "mlflow/mlflow",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mlflow /\n\n      mlflow  \n\n    \n      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "lang": "Python",
+   "stars": 30400,
+   "forks": 6853,
+   "today": 69
+  },
+  {
+   "full": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nextlevelbuilder /\n\n      ui-ux-pro-max-skill  \n\n    \n      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 172044,
+   "forks": 17890,
+   "today": 1962
+  },
+  {
+   "full": "kalil0321/reverse-api-engineer",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        kalil0321 /\n\n      reverse-api-engineer  \n\n    \n      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 11870,
+   "forks": 1095,
+   "today": 1504
+  },
+  {
+   "full": "Gamer92000/echo-dot-assist",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Gamer92000 /\n\n      echo-dot-assist  \n\n    \n      Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "lang": "C",
+   "stars": 3848,
+   "forks": 348,
+   "today": 281
+  },
+  {
+   "full": "ccch1mneyyy/dsh-TUI",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ccch1mneyyy /\n\n      dsh-TUI  \n\n    \n      DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "lang": "TypeScript",
+   "stars": 9740,
+   "forks": 478,
+   "today": 83
+  },
+  {
+   "full": "pydantic/monty",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        pydantic /\n\n      monty  \n\n    \n      A secure Python sandbox, written in Rust, for code written by AI.",
+   "lang": "Rust",
+   "stars": 10308,
+   "forks": 613,
+   "today": 294
+  },
+  {
+   "full": "armanlife/arman-vpn-client",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        armanlife /\n\n      arman-vpn-client  \n\n    \n      Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "lang": "Go",
+   "stars": 2602,
+   "forks": 166,
+   "today": 340
   }
  ]
 }
