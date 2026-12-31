@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2026-12-30T07:29:32.876709+00:00",
+ "updatedAt": "2026-12-31T07:33:36.309348+00:00",
  "repos": [
+  {
+   "full": "cursor/plugins",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        cursor /\n\n      plugins  \n\n    \n      Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 33324,
+   "forks": 3541,
+   "today": 2574
+  },
   {
    "full": "0x0funky/agent-sprite-forge",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        0x0funky /\n\n      agent-sprite-forge  \n\n    \n      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars": 13787,
-   "forks": 1119,
-   "today": 2086
-  },
-  {
-   "full": "BitterSecurity/Decepticon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
-   "lang": "Python",
-   "stars": 30912,
-   "forks": 5437,
-   "today": 2508
-  },
-  {
-   "full": "Thysrael/Horizon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Thysrael /\n\n      Horizon  \n\n    \n      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "lang": "Python",
-   "stars": 24164,
-   "forks": 3113,
-   "today": 1197
-  },
-  {
-   "full": "thisnick/agent-wechat",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        thisnick /\n\n      agent-wechat  \n\n    \n      Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-   "lang": "Rust",
-   "stars": 5515,
-   "forks": 2230,
-   "today": 1877
-  },
-  {
-   "full": "shinyobjectz/raea",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shinyobjectz /\n\n      raea  \n\n    \n      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-   "lang": "TypeScript",
-   "stars": 8343,
-   "forks": 623,
-   "today": 295
-  },
-  {
-   "full": "infiniflow/ragflow",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        infiniflow /\n\n      ragflow  \n\n    \n      RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "lang": "Go",
-   "stars": 96865,
-   "forks": 11878,
-   "today": 280
-  },
-  {
-   "full": "Panniantong/Agent-Reach",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Panniantong /\n\n      Agent-Reach  \n\n    \n      Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "lang": "Python",
-   "stars": 130729,
-   "forks": 11725,
-   "today": 1676
+   "stars": 15197,
+   "forks": 1217,
+   "today": 2326
   },
   {
    "full": "mattpocock/skills",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 361338,
-   "forks": 30572,
-   "today": 1134
+   "stars": 362803,
+   "forks": 30676,
+   "today": 1689
+  },
+  {
+   "full": "OpenBMB/VoxCPM",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        OpenBMB /\n\n      VoxCPM  \n\n    \n      VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": 46950,
+   "forks": 5303,
+   "today": 495
   },
   {
    "full": "pbakaus/impeccable",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        pbakaus /\n\n      impeccable  \n\n    \n      The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "lang": "Rust",
-   "stars": 133301,
-   "forks": 8164,
-   "today": 561
+   "stars": 134296,
+   "forks": 8215,
+   "today": 1065
   },
   {
-   "full": "HeyPuter/everything",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        HeyPuter /\n\n      everything  \n\n    \n      We're rebuilding and open-sourcing the world’s software from scratch.",
+   "full": "BitterSecurity/Decepticon",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BitterSecurity /\n\n      Decepticon  \n\n    \n      Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 32489,
+   "forks": 5713,
+   "today": 2052
+  },
+  {
+   "full": "infiniflow/ragflow",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        infiniflow /\n\n      ragflow  \n\n    \n      RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "lang": "Go",
+   "stars": 97370,
+   "forks": 11928,
+   "today": 635
+  },
+  {
+   "full": "thisnick/agent-wechat",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        thisnick /\n\n      agent-wechat  \n\n    \n      Paused. Updates: thisnick.me/updates",
+   "lang": "HTML",
+   "stars": 5815,
+   "forks": 2352,
+   "today": 1024
+  },
+  {
+   "full": "coreyhaines31/marketingskills",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        coreyhaines31 /\n\n      marketingskills  \n\n    \n      Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "lang": "JavaScript",
-   "stars": 18145,
-   "forks": 1729,
-   "today": 692
+   "stars": 70159,
+   "forks": 10503,
+   "today": 313
+  },
+  {
+   "full": "opendatalab/MinerU",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        opendatalab /\n\n      MinerU  \n\n    \n      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 90044,
+   "forks": 7243,
+   "today": 403
   }
  ]
 }
