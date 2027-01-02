@@ -1,86 +1,86 @@
 {
  "source": "trending",
- "updatedAt": "2027-01-01T07:46:18.210565+00:00",
+ "updatedAt": "2027-01-02T07:22:17.065217+00:00",
  "repos": [
   {
-   "full": "0x0funky/agent-sprite-forge",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        0x0funky /\n\n      agent-sprite-forge  \n\n    \n      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-   "lang": "Python",
-   "stars": 16213,
-   "forks": 1315,
-   "today": 1260
+   "full": "physicsdolphin/nv-uefi-unlocker",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        physicsdolphin /\n\n      nv-uefi-unlocker  \n\n    \n      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars": 10042,
+   "forks": 667,
+   "today": 1564
   },
   {
    "full": "mattpocock/skills",
    "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mattpocock /\n\n      skills  \n\n    \n      Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 363870,
-   "forks": 30775,
-   "today": 1489
-  },
-  {
-   "full": "KeygraphHQ/shannon",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KeygraphHQ /\n\n      shannon  \n\n    \n      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "lang": "TypeScript",
-   "stars": 56118,
-   "forks": 6625,
-   "today": 207
-  },
-  {
-   "full": "opendatalab/MinerU",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        opendatalab /\n\n      MinerU  \n\n    \n      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "lang": "Python",
-   "stars": 90783,
-   "forks": 7286,
-   "today": 968
-  },
-  {
-   "full": "soxoj/maigret",
-   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        soxoj /\n\n      maigret  \n\n    \n      🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-   "lang": "Python",
-   "stars": 43148,
-   "forks": 3588,
-   "today": 152
+   "stars": 365239,
+   "forks": 30874,
+   "today": 1051
   },
   {
    "full": "firecrawl/firecrawl",
    "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        firecrawl /\n\n      firecrawl  \n\n    \n      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "lang": "TypeScript",
-   "stars": 227615,
-   "forks": 11873,
-   "today": 1189
+   "stars": 228632,
+   "forks": 11935,
+   "today": 909
   },
   {
-   "full": "shinyobjectz/raea",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        shinyobjectz /\n\n      raea  \n\n    \n      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-   "lang": "TypeScript",
-   "stars": 9884,
-   "forks": 704,
-   "today": 318
-  },
-  {
-   "full": "hatchet-dev/hatchet",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        hatchet-dev /\n\n      hatchet  \n\n    \n      🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "full": "t8y2/motty",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        t8y2 /\n\n      motty  \n\n    \n      SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
    "lang": "Go",
-   "stars": 8851,
-   "forks": 603,
-   "today": 35
+   "stars": 7102,
+   "forks": 643,
+   "today": 124
   },
   {
-   "full": "bytedance/deer-flow",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        bytedance /\n\n      deer-flow  \n\n    \n      An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-   "lang": "Python",
-   "stars": 88429,
-   "forks": 12668,
-   "today": 376
-  },
-  {
-   "full": "physicsdolphin/nv-uefi-unlocker",
-   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        physicsdolphin /\n\n      nv-uefi-unlocker  \n\n    \n      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "full": "AlexsJones/llmfit",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        AlexsJones /\n\n      llmfit  \n\n    \n      Hundreds of models & providers. One command to find what runs on your hardware.",
    "lang": "Rust",
-   "stars": 8132,
-   "forks": 569,
-   "today": 1774
+   "stars": 42583,
+   "forks": 2816,
+   "today": 45
+  },
+  {
+   "full": "OpenBMB/MiniCPM-o",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        OpenBMB /\n\n      MiniCPM-o  \n\n    \n      See, listen, and speak while thinking and acting.",
+   "lang": "Python",
+   "stars": 28445,
+   "forks": 2235,
+   "today": 362
+  },
+  {
+   "full": "KeygraphHQ/shannon",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KeygraphHQ /\n\n      shannon  \n\n    \n      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 56578,
+   "forks": 6660,
+   "today": 444
+  },
+  {
+   "full": "soxoj/maigret",
+   "desc": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        soxoj /\n\n      maigret  \n\n    \n      🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "lang": "Python",
+   "stars": 43957,
+   "forks": 3639,
+   "today": 684
+  },
+  {
+   "full": "google/osv-scanner",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      osv-scanner  \n\n    \n      Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "lang": "Go",
+   "stars": 12743,
+   "forks": 984,
+   "today": 144
+  },
+  {
+   "full": "LadybirdBrowser/ladybird",
+   "desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        LadybirdBrowser /\n\n      ladybird  \n\n    \n      Truly independent web browser",
+   "lang": "Rust",
+   "stars": 73715,
+   "forks": 3566,
+   "today": 161
   }
  ]
 }
